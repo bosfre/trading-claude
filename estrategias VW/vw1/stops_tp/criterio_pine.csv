@@ -1,0 +1,55 @@
+variante,lado,TF_train_y_val,TF_oos,TF_full
+3 %,ambos,0,0,0
+3 %,solo largos,0,0,0
+3 %,solo cortos,0,0,0
+5 %,ambos,0,0,0
+5 %,solo largos,0,0,0
+5 %,solo cortos,0,0,0
+8 %,ambos,0,0,0
+8 %,solo largos,0,0,0
+8 %,solo cortos,0,0,0
+10 %,ambos,1,0,0
+10 %,solo largos,0,0,0
+10 %,solo cortos,1,0,0
+15 %,ambos,1,0,0
+15 %,solo largos,0,0,0
+15 %,solo cortos,1,0,0
+20 %,ambos,2,0,1
+20 %,solo largos,0,0,0
+20 %,solo cortos,0,1,1
+25 %,ambos,0,1,2
+25 %,solo largos,0,2,1
+25 %,solo cortos,0,1,1
+30 %,ambos,1,2,0
+30 %,solo largos,1,2,0
+30 %,solo cortos,0,2,1
+40 %,ambos,0,2,1
+40 %,solo largos,0,2,2
+40 %,solo cortos,1,1,2
+50 %,ambos,0,3,2
+50 %,solo largos,0,3,3
+50 %,solo cortos,0,0,0
+1R,ambos,0,0,0
+1R,solo largos,0,0,0
+1R,solo cortos,0,0,0
+1.5R,ambos,0,0,0
+1.5R,solo largos,0,1,0
+1.5R,solo cortos,0,0,0
+2R,ambos,0,0,0
+2R,solo largos,0,0,0
+2R,solo cortos,0,0,0
+3R,ambos,1,0,0
+3R,solo largos,1,1,0
+3R,solo cortos,1,0,0
+4R,ambos,2,1,1
+4R,solo largos,1,1,2
+4R,solo cortos,1,1,0
+6R,ambos,1,2,2
+6R,solo largos,1,2,2
+6R,solo cortos,1,2,2
+8R,ambos,1,2,2
+8R,solo largos,0,2,1
+8R,solo cortos,0,1,2
+sin TP,ambos,0,2,1
+sin TP,solo largos,0,2,1
+sin TP,solo cortos,0,0,0
