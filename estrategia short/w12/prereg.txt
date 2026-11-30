@@ -1,0 +1,18 @@
+PRE-REGISTRO W12 (escrito antes de ejecutar ninguna variante nueva y antes de mirar W11 en 2026)
+Baseline: W11 (stop por tipo de entrada en 1D/4H; 1H sin toma parcial, riesgo 5,5 %). Se muestra tambien W10 (la que usa VW1).
+Paso 1: W10 frente a W11 en todas las ventanas, incluida 2026-01-11 -> 11-30 (W11 nunca se habia medido ahi; W10 si hasta 10-03).
+Paso 2: 9 variantes, mismo parametro en 1H/4H/1D, una sola vez cada una:
+  F1 solo cortos si BTC cierra bajo su EMA 800 h      F2 mitad de riesgo si BTC esta sobre su EMA 800 h
+  F3 solo cortos si ETH/BTC bajo su EMA 800 h         F4 solo cortos si ETH (cierre diario) bajo su SMA 200 dias
+  X1 stop a entrada al ganar 1R                       X2 stop a entrada al ganar 2R
+  X3 salir a las 72 h si no esta en ganancia          X4 salir a las 168 h si no esta en ganancia
+  X5 ruptura fallida: salir si en 72 h cierra otra vez sobre el minimo roto
+Criterio (todo): Calmar mejor que W11 en TRAIN (2017-21) y en VAL (2022-23) en >=2 de 3 TF; rentabilidad DEV (2017 -> 2026-01-10) mayor en >=2 TF;
+  Calmar OOS1 (2024 -> 2026-01-10) no peor en >=2 TF. Solo lo que pase se mira en 2026 para decidir.
+Costes: 0,05 % comision + 0,03 % slippage por lado (los de W). Riesgo igual al de W11.
+
+ENMIENDA (despues del paso 1): W11 resulto peor que W10 en 2026 en las 3 TF. Las 9 variantes se miden sobre las dos bases (W11 y W10) con el mismo criterio.
+
+PASO 4 (stop inicial, escrito antes de ejecutarlo). Cada lado por separado, motor conjunto VW1, 0,08 % por lado, stop activo desde la entrada.
+Solo cambia el stop INICIAL (el trailing queda igual); el tamano se ajusta para mantener el mismo riesgo por operacion (tope 2x).
+Variantes: multiplo del ATR x0,5 / x0,67 / x0,83 / x1,2 / x1,4 del actual; stop fijo 2 / 3 / 5 / 8 / 12 %. Cortos sobre W10. Mismo criterio que arriba.
