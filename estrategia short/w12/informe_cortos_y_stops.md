@@ -2,9 +2,11 @@
 
 Fecha: 2026-11-30. ETH 2017-08-17 → 2026-11-30. Resultados en rentabilidad / caída máxima.
 
+> **Corrección (2026-12-01):** este informe dice que W11 no se había visto en 2026. No es así: `W12_resultados.md` (2026-11-20) ya lo midió y obtuvo la misma conclusión (W11 por debajo de W10 en las tres temporalidades). Los costes usados aquí son además menores que los confirmados entonces (0,06 % de comisión + 0,06 % de slippage por lado).
+
 ## Conclusión
 **No he encontrado una mejora robusta de los cortos ni del stop inicial. VW1 (con W10) se queda como está.**
-- W11 mejoraba a W10 hasta enero de 2026, pero en 2026 (nunca visto por W11) queda por debajo en las tres temporalidades.
+- W11 mejoraba a W10 hasta enero de 2026, pero en 2026 (tramo posterior a su diseño) queda por debajo en las tres temporalidades.
 - 9 ideas nuevas: solo «salir si la ruptura falla» (X5) pasa el criterio, y solo sobre W11, con ganancia pequeña; resta en 1H 2024-25 y empeora en BTC y DOGE. Rechazada.
 - 10 cambios del stop inicial por lado: ninguno pasa.
 - Subir el riesgo de los cortos sube rentabilidad y caída: es apalancamiento, no una mejora.
