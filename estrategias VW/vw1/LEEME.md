@@ -52,6 +52,10 @@ Con comisión 0,08 % por lado, ETH 2017-08-17 → 2026-10-03, riesgos por defect
 - El DD de VW1 es entre 0,2 y 4,1 puntos mayor que el del peor de sus componentes; el remuestreo de operaciones da DD mediano −26 % y 5 % peor −39 % a −41 %.
 - Cifras esperadas para comparar con TradingView: apartado 8 del informe. No habrá coincidencia exacta (datos, emulador, indicadores); pon el rango desde 2017-08-17.
 
+## Pruebas en condiciones adversas
+
+Informe: [`informe_VW1_estres.md`](informe_VW1_estres.md) · código y CSV: [`estres_vw1/`](estres_vw1/). Con costes y ejecución manual realistas y mitad de riesgo, 1H queda en 16,8 % anual y −14,6 % de caída en 2024 → 2026-10; con el escenario malo la ventaja casi desaparece (2,7 % / −22,7 %).
+
 ## Stops y take profit fijo (2026-11-30)
 
 Informe, código y datos en [`stops_tp/`](stops_tp/informe_stops_TP.md). El stop es trailing; ningún take profit fijo mejora VW1 de forma consistente, así que no se cambia nada.
