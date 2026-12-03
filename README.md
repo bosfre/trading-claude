@@ -10,7 +10,7 @@ Desarrollo y backtest de estrategias de trading sobre Ethereum (TradingView / Pi
 | `estrategias VW/` | Combinadas LONG + SHORT en un solo Pine (VW1 = V10 + W10). Empieza por [`estrategias VW/README.md`](estrategias%20VW/README.md). |
 | `csvs/` | Datos OHLCV compartidos. ETHUSDT 1D/4H/1H (Binance, 2017-08-17 → 2026-01-06); BTCUSDT y DOGEUSDT (15m, 1h, 4h), ETCUSDT (1h, 4h); tres extractos `ETHUSDT-*-2026-01-*.csv` en bruto (timestamp unix en ms); `ext2026/` = ETH/USD 2026-01-06 → noviembre de 2026 (Twelve Data 1H/4H, Alpha Vantage 1D). |
 
-Los backtests calculan la raíz del repo a partir de su propia ubicación (`pip install numba pandas numpy scipy`).
+Los backtests calculan la raíz del repo a partir de su propia ubicación (`pip install -r requirements.txt`; entorno en `.venv/`, ver `CLAUDE.md`).
 
 ## Notas para quien lea el repo
 - En `estrategia long/` varias carpetas están anidadas (`backtest_v6/backtest_v6/`, etc.). **No aplanarlas:** algunos scripts calculan la raíz desde su ubicación (`HERE/../../..`).
