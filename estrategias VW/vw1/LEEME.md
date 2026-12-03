@@ -60,6 +60,12 @@ Informe: [`informe_VW1_estres.md`](informe_VW1_estres.md) · código y CSV: [`es
 
 Informe, código y datos en [`stops_tp/`](stops_tp/informe_stops_TP.md). El stop es trailing; ningún take profit fijo mejora VW1 de forma consistente, así que no se cambia nada.
 
+## Gráficos (2026-12-03)
+
+[`graficos/`](graficos/LEEME.md): dashboard interactivo [`graficos/dashboard_VW1.html`](graficos/dashboard_VW1.html) (equity, drawdown, rentabilidad anual y tablas por tramo, con filtro de temporalidad y tramo) y PNG de equity + drawdown por temporalidad. Mismo motor y mismas cifras que el informe.
+
+![VW1 1H](graficos/VW1_equity_dd_1h.png)
+
 ## Siguientes pasos naturales
 
 1. Compilar en TradingView (1H, 4H, 1D) y comparar con la tabla del apartado 8 del informe; comprobar también que con `Operar SHORT` desactivado se parece a V10 y con `Operar LONG` desactivado a W10 (con la diferencia de costes del punto 1).

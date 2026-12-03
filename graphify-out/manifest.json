@@ -1,0 +1,1250 @@
+{
+  "estrategia long/v10/backtest_v10/anchor10.py": {
+    "mtime": 1796293824.876243,
+    "seen": 1796294328.1480777,
+    "ast_hash": "0aebfb0dcd18597bcee8244fe57669f2",
+    "semantic_hash": "0aebfb0dcd18597bcee8244fe57669f2"
+  },
+  "estrategia long/v10/backtest_v10/compare9.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480882,
+    "ast_hash": "8407ae2d8d58f6dd22e511edbf2a695f",
+    "semantic_hash": "8407ae2d8d58f6dd22e511edbf2a695f"
+  },
+  "estrategia long/v10/backtest_v10/compare9b.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480913,
+    "ast_hash": "a4d0ea34527d54641a184d0f552db5d1",
+    "semantic_hash": "a4d0ea34527d54641a184d0f552db5d1"
+  },
+  "estrategia long/v10/backtest_v10/compare9c.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.148093,
+    "ast_hash": "2a1e2f71b914047359752203c3b9586f",
+    "semantic_hash": "2a1e2f71b914047359752203c3b9586f"
+  },
+  "estrategia long/v10/backtest_v10/compare9c_b.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480942,
+    "ast_hash": "c9246ad8720a4bf57e88fefb7b130b8c",
+    "semantic_hash": "c9246ad8720a4bf57e88fefb7b130b8c"
+  },
+  "estrategia long/v10/backtest_v10/d9_diag.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480958,
+    "ast_hash": "587cb5805a713f6db927bb914e513027",
+    "semantic_hash": "587cb5805a713f6db927bb914e513027"
+  },
+  "estrategia long/v10/backtest_v10/data.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.148097,
+    "ast_hash": "0c235cdb6aa52481fefa78e52746faf9",
+    "semantic_hash": "0c235cdb6aa52481fefa78e52746faf9"
+  },
+  "estrategia long/v10/backtest_v10/data8.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480978,
+    "ast_hash": "fa132d2a5af8471b0717d2661286a4cb",
+    "semantic_hash": "fa132d2a5af8471b0717d2661286a4cb"
+  },
+  "estrategia long/v10/backtest_v10/dbg_stall.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1480987,
+    "ast_hash": "1e16570a4d1b62fc7c69fe5b5ab142dd",
+    "semantic_hash": "1e16570a4d1b62fc7c69fe5b5ab142dd"
+  },
+  "estrategia long/v10/backtest_v10/eng.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1481,
+    "ast_hash": "e1fcf5c6c9e3c3d4f729412606febc3d",
+    "semantic_hash": "e1fcf5c6c9e3c3d4f729412606febc3d"
+  },
+  "estrategia long/v10/backtest_v10/eng10.py": {
+    "mtime": 1796293824.8886948,
+    "seen": 1796294328.1481013,
+    "ast_hash": "ddaaa7d67844191feb554ef7f296dee3",
+    "semantic_hash": "ddaaa7d67844191feb554ef7f296dee3"
+  },
+  "estrategia long/v10/backtest_v10/eng8.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148103,
+    "ast_hash": "87fd96836c426414f5b6157a04b52365",
+    "semantic_hash": "87fd96836c426414f5b6157a04b52365"
+  },
+  "estrategia long/v10/backtest_v10/engtv.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148104,
+    "ast_hash": "be680864dbf7b017a5c63205579c14dc",
+    "semantic_hash": "be680864dbf7b017a5c63205579c14dc"
+  },
+  "estrategia long/v10/backtest_v10/ens10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148105,
+    "ast_hash": "11a1b168fa7bae5a0c1182c2d5d6bf59",
+    "semantic_hash": "11a1b168fa7bae5a0c1182c2d5d6bf59"
+  },
+  "estrategia long/v10/backtest_v10/exp10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148106,
+    "ast_hash": "621a560bdedd3ab1928dcb45e903aae5",
+    "semantic_hash": "621a560bdedd3ab1928dcb45e903aae5"
+  },
+  "estrategia long/v10/backtest_v10/exp8.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148107,
+    "ast_hash": "4c5967e9419bc8c25642a499aad62384",
+    "semantic_hash": "4c5967e9419bc8c25642a499aad62384"
+  },
+  "estrategia long/v10/backtest_v10/exp9.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481078,
+    "ast_hash": "86276a3e386ca12b8b4ffc2c6fb3f992",
+    "semantic_hash": "86276a3e386ca12b8b4ffc2c6fb3f992"
+  },
+  "estrategia long/v10/backtest_v10/final10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481092,
+    "ast_hash": "42d014203cb21ded450a33363d055eba",
+    "semantic_hash": "42d014203cb21ded450a33363d055eba"
+  },
+  "estrategia long/v10/backtest_v10/gates9.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481106,
+    "ast_hash": "e83c8fa1ce034fdec80aa6c6ab57be9a",
+    "semantic_hash": "e83c8fa1ce034fdec80aa6c6ab57be9a"
+  },
+  "estrategia long/v10/backtest_v10/gen.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481116,
+    "ast_hash": "7b3b76a9e55c727d3a06d0d11697892c",
+    "semantic_hash": "7b3b76a9e55c727d3a06d0d11697892c"
+  },
+  "estrategia long/v10/backtest_v10/lab.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481123,
+    "ast_hash": "b8b540f5c04ce101b211decf4af553ef",
+    "semantic_hash": "b8b540f5c04ce101b211decf4af553ef"
+  },
+  "estrategia long/v10/backtest_v10/mk_exp10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481135,
+    "ast_hash": "9554eb207ece5f34866c7deba78763d4",
+    "semantic_hash": "9554eb207ece5f34866c7deba78763d4"
+  },
+  "estrategia long/v10/backtest_v10/mk_exp9.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148115,
+    "ast_hash": "aaa592b68c5f132acabf09eba674feac",
+    "semantic_hash": "aaa592b68c5f132acabf09eba674feac"
+  },
+  "estrategia long/v10/backtest_v10/mk_report10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148116,
+    "ast_hash": "d2d41b21dbc003423158f3d211e8069b",
+    "semantic_hash": "d2d41b21dbc003423158f3d211e8069b"
+  },
+  "estrategia long/v10/backtest_v10/mk_report9.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148117,
+    "ast_hash": "43f14ab0a6c9e3aeb65ca5f1fd23b2fc",
+    "semantic_hash": "43f14ab0a6c9e3aeb65ca5f1fd23b2fc"
+  },
+  "estrategia long/v10/backtest_v10/preset_riesgo_V10.json": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481183,
+    "ast_hash": "86d5ba0bd5c87f7eff406a1159076213",
+    "semantic_hash": "86d5ba0bd5c87f7eff406a1159076213"
+  },
+  "estrategia long/v10/backtest_v10/repro10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481192,
+    "ast_hash": "9ccbe4c73bbe2328ca85d49e12a8d9c1",
+    "semantic_hash": "9ccbe4c73bbe2328ca85d49e12a8d9c1"
+  },
+  "estrategia long/v10/backtest_v10/round10a.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481202,
+    "ast_hash": "04e301bbbc0f7017ba8c27af93b689b2",
+    "semantic_hash": "04e301bbbc0f7017ba8c27af93b689b2"
+  },
+  "estrategia long/v10/backtest_v10/round10b.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148121,
+    "ast_hash": "c1bd27f06fd2d3f820f9f40a9330e564",
+    "semantic_hash": "c1bd27f06fd2d3f820f9f40a9330e564"
+  },
+  "estrategia long/v10/backtest_v10/round10c.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.148122,
+    "ast_hash": "a9984d7f5bfea63911acb5e1ee71961a",
+    "semantic_hash": "a9984d7f5bfea63911acb5e1ee71961a"
+  },
+  "estrategia long/v10/backtest_v10/round9a.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481235,
+    "ast_hash": "66c333212fedda3295c7b2969e49f08a",
+    "semantic_hash": "66c333212fedda3295c7b2969e49f08a"
+  },
+  "estrategia long/v10/backtest_v10/sigs.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481245,
+    "ast_hash": "ba471d2373387db7a265f1971e41e8f6",
+    "semantic_hash": "ba471d2373387db7a265f1971e41e8f6"
+  },
+  "estrategia long/v10/backtest_v10/test_eng10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481252,
+    "ast_hash": "d5e5027cf9d282e738895af4a493d6b3",
+    "semantic_hash": "d5e5027cf9d282e738895af4a493d6b3"
+  },
+  "estrategia long/v10/backtest_v10/tv9.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481261,
+    "ast_hash": "8471f5dc4d99c990c3929e96c9841fdd",
+    "semantic_hash": "8471f5dc4d99c990c3929e96c9841fdd"
+  },
+  "estrategia long/v10/backtest_v10/tv9b.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481273,
+    "ast_hash": "c23616af3cfba915e2b59ad93389c89e",
+    "semantic_hash": "c23616af3cfba915e2b59ad93389c89e"
+  },
+  "estrategia long/v10/backtest_v10/v7ref10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481287,
+    "ast_hash": "412b21872f9217945e2ed05e919d973e",
+    "semantic_hash": "412b21872f9217945e2ed05e919d973e"
+  },
+  "estrategia long/v10/backtest_v10/verify10.py": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1481295,
+    "ast_hash": "c2cd270cc592a03933dd2b9d5cb185e1",
+    "semantic_hash": "c2cd270cc592a03933dd2b9d5cb185e1"
+  },
+  "estrategia long/v11/exp11.py": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1481304,
+    "ast_hash": "fa6470c4d77e199271fd50ddebb10c63",
+    "semantic_hash": "fa6470c4d77e199271fd50ddebb10c63"
+  },
+  "estrategia long/v11/funding11.py": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1481314,
+    "ast_hash": "8fc91be5f801f397bae733db0544a40e",
+    "semantic_hash": "8fc91be5f801f397bae733db0544a40e"
+  },
+  "estrategia long/v11/mk_macro.py": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1481323,
+    "ast_hash": "c64810b20f6927d9b77c61b5f4320764",
+    "semantic_hash": "c64810b20f6927d9b77c61b5f4320764"
+  },
+  "estrategia long/v11/round11a.py": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1481333,
+    "ast_hash": "7d94ff69b3163b3f86240a46d19e14e3",
+    "semantic_hash": "7d94ff69b3163b3f86240a46d19e14e3"
+  },
+  "estrategia long/v11/verify11.py": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1481342,
+    "ast_hash": "9dc263653cca8fe7b457a7a15b579bc4",
+    "semantic_hash": "9dc263653cca8fe7b457a7a15b579bc4"
+  },
+  "estrategia long/v6/backtest_v6/baseline.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481352,
+    "ast_hash": "a1627cf0cd6115ee7ec1fc3d32c82b21",
+    "semantic_hash": "a1627cf0cd6115ee7ec1fc3d32c82b21"
+  },
+  "estrategia long/v6/backtest_v6/core.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481376,
+    "ast_hash": "f4d5921e6b6c838f00e87a09be47a073",
+    "semantic_hash": "f4d5921e6b6c838f00e87a09be47a073"
+  },
+  "estrategia long/v6/backtest_v6/data.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481383,
+    "ast_hash": "d85302120906d1af992ea64c626bfc1e",
+    "semantic_hash": "d85302120906d1af992ea64c626bfc1e"
+  },
+  "estrategia long/v6/backtest_v6/diag.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481392,
+    "ast_hash": "bd4e8c51e8803b9a0e1ac0574dd1902c",
+    "semantic_hash": "bd4e8c51e8803b9a0e1ac0574dd1902c"
+  },
+  "estrategia long/v6/backtest_v6/eng.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.14814,
+    "ast_hash": "e1fcf5c6c9e3c3d4f729412606febc3d",
+    "semantic_hash": "e1fcf5c6c9e3c3d4f729412606febc3d"
+  },
+  "estrategia long/v6/backtest_v6/final2.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481411,
+    "ast_hash": "6e6451296f299ffa2421cb8421bd9002",
+    "semantic_hash": "6e6451296f299ffa2421cb8421bd9002"
+  },
+  "estrategia long/v6/backtest_v6/final3.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.148142,
+    "ast_hash": "a956bceb34588af07dbe7bd68c02c015",
+    "semantic_hash": "a956bceb34588af07dbe7bd68c02c015"
+  },
+  "estrategia long/v6/backtest_v6/final_cfg.json": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.148143,
+    "ast_hash": "0510b5b21b6c5ae44d6b81c30556af8f",
+    "semantic_hash": "0510b5b21b6c5ae44d6b81c30556af8f"
+  },
+  "estrategia long/v6/backtest_v6/freeze.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481438,
+    "ast_hash": "3d8b303f878cdad75cba745ea2fb0e5f",
+    "semantic_hash": "3d8b303f878cdad75cba745ea2fb0e5f"
+  },
+  "estrategia long/v6/backtest_v6/gen.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.148145,
+    "ast_hash": "7b3b76a9e55c727d3a06d0d11697892c",
+    "semantic_hash": "7b3b76a9e55c727d3a06d0d11697892c"
+  },
+  "estrategia long/v6/backtest_v6/newcsv.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481457,
+    "ast_hash": "fe320d195a678003f61bed0ecc66eda5",
+    "semantic_hash": "fe320d195a678003f61bed0ecc66eda5"
+  },
+  "estrategia long/v6/backtest_v6/risk.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481466,
+    "ast_hash": "bf9e20cd6828606a76dd693440c7aaf2",
+    "semantic_hash": "bf9e20cd6828606a76dd693440c7aaf2"
+  },
+  "estrategia long/v6/backtest_v6/robust.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481478,
+    "ast_hash": "42edc4dbf90e25ab50001f444730db41",
+    "semantic_hash": "42edc4dbf90e25ab50001f444730db41"
+  },
+  "estrategia long/v6/backtest_v6/search.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481485,
+    "ast_hash": "cc3153e030e44eae083eb4c4493b5f6d",
+    "semantic_hash": "cc3153e030e44eae083eb4c4493b5f6d"
+  },
+  "estrategia long/v6/backtest_v6/search2.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481493,
+    "ast_hash": "078f8cf043f31e364400fc71a76681ad",
+    "semantic_hash": "078f8cf043f31e364400fc71a76681ad"
+  },
+  "estrategia long/v6/backtest_v6/sigs.py": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.1481502,
+    "ast_hash": "ba471d2373387db7a265f1971e41e8f6",
+    "semantic_hash": "ba471d2373387db7a265f1971e41e8f6"
+  },
+  "estrategia long/v7/backtest_v7/core.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481514,
+    "ast_hash": "f4d5921e6b6c838f00e87a09be47a073",
+    "semantic_hash": "f4d5921e6b6c838f00e87a09be47a073"
+  },
+  "estrategia long/v7/backtest_v7/data.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148152,
+    "ast_hash": "d85302120906d1af992ea64c626bfc1e",
+    "semantic_hash": "d85302120906d1af992ea64c626bfc1e"
+  },
+  "estrategia long/v7/backtest_v7/diag7a.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481528,
+    "ast_hash": "8d849aaae8f626fc1c85184023c75bc2",
+    "semantic_hash": "8d849aaae8f626fc1c85184023c75bc2"
+  },
+  "estrategia long/v7/backtest_v7/diag7b.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481538,
+    "ast_hash": "0a1209b91a1fee9e29f1368c6ef92d7e",
+    "semantic_hash": "0a1209b91a1fee9e29f1368c6ef92d7e"
+  },
+  "estrategia long/v7/backtest_v7/diag_short.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148155,
+    "ast_hash": "6780cb23cdc2297137322447956d4445",
+    "semantic_hash": "6780cb23cdc2297137322447956d4445"
+  },
+  "estrategia long/v7/backtest_v7/eng.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481562,
+    "ast_hash": "e1fcf5c6c9e3c3d4f729412606febc3d",
+    "semantic_hash": "e1fcf5c6c9e3c3d4f729412606febc3d"
+  },
+  "estrategia long/v7/backtest_v7/eng7.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148157,
+    "ast_hash": "d729c0884d7bd2bfc2d0f415e58f880a",
+    "semantic_hash": "d729c0884d7bd2bfc2d0f415e58f880a"
+  },
+  "estrategia long/v7/backtest_v7/exp.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481576,
+    "ast_hash": "9f2929ee3c4de5f14231ec6bead32f16",
+    "semantic_hash": "9f2929ee3c4de5f14231ec6bead32f16"
+  },
+  "estrategia long/v7/backtest_v7/export_final.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148159,
+    "ast_hash": "f326b2836c892f51696774e7b064c50b",
+    "semantic_hash": "f326b2836c892f51696774e7b064c50b"
+  },
+  "estrategia long/v7/backtest_v7/final1_dev.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.14816,
+    "ast_hash": "8ed0067e94f79ebd44c4b05b1fde7d50",
+    "semantic_hash": "8ed0067e94f79ebd44c4b05b1fde7d50"
+  },
+  "estrategia long/v7/backtest_v7/final2_oos.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148161,
+    "ast_hash": "03632ba6d10021aaf8c38781c769ca64",
+    "semantic_hash": "03632ba6d10021aaf8c38781c769ca64"
+  },
+  "estrategia long/v7/backtest_v7/final3_confirm.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481621,
+    "ast_hash": "63c9fdf952b6368c776fcd243637da72",
+    "semantic_hash": "63c9fdf952b6368c776fcd243637da72"
+  },
+  "estrategia long/v7/backtest_v7/gen.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481628,
+    "ast_hash": "7b3b76a9e55c727d3a06d0d11697892c",
+    "semantic_hash": "7b3b76a9e55c727d3a06d0d11697892c"
+  },
+  "estrategia long/v7/backtest_v7/lab.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481638,
+    "ast_hash": "b8b540f5c04ce101b211decf4af553ef",
+    "semantic_hash": "b8b540f5c04ce101b211decf4af553ef"
+  },
+  "estrategia long/v7/backtest_v7/repro_v6.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481645,
+    "ast_hash": "57770029842b7527ad06e7b510f80cf4",
+    "semantic_hash": "57770029842b7527ad06e7b510f80cf4"
+  },
+  "estrategia long/v7/backtest_v7/round1.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481657,
+    "ast_hash": "d345e756ebaadc5fde6587d0c7661ddd",
+    "semantic_hash": "d345e756ebaadc5fde6587d0c7661ddd"
+  },
+  "estrategia long/v7/backtest_v7/round2.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481667,
+    "ast_hash": "ae500b3a2ec37b824367876df2c628f0",
+    "semantic_hash": "ae500b3a2ec37b824367876df2c628f0"
+  },
+  "estrategia long/v7/backtest_v7/round3.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481676,
+    "ast_hash": "a57593685558d38cb4773a7f505ea03d",
+    "semantic_hash": "a57593685558d38cb4773a7f505ea03d"
+  },
+  "estrategia long/v7/backtest_v7/round4.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481688,
+    "ast_hash": "d5b6cf140ecac47043dc0c7f104af03f",
+    "semantic_hash": "d5b6cf140ecac47043dc0c7f104af03f"
+  },
+  "estrategia long/v7/backtest_v7/round5.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481698,
+    "ast_hash": "ee00c9b3a5d089a6ae05ac3f221aba3e",
+    "semantic_hash": "ee00c9b3a5d089a6ae05ac3f221aba3e"
+  },
+  "estrategia long/v7/backtest_v7/round6.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481707,
+    "ast_hash": "566ae6f5856216d5b3db9291c47ad663",
+    "semantic_hash": "566ae6f5856216d5b3db9291c47ad663"
+  },
+  "estrategia long/v7/backtest_v7/round7.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481721,
+    "ast_hash": "5a95bd4bef54c16460774cb0e136b183",
+    "semantic_hash": "5a95bd4bef54c16460774cb0e136b183"
+  },
+  "estrategia long/v7/backtest_v7/sigs.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148173,
+    "ast_hash": "ba471d2373387db7a265f1971e41e8f6",
+    "semantic_hash": "ba471d2373387db7a265f1971e41e8f6"
+  },
+  "estrategia long/v7/backtest_v7/test_eng7.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481738,
+    "ast_hash": "d9791f784d852e0c60767b844f5d78ae",
+    "semantic_hash": "d9791f784d852e0c60767b844f5d78ae"
+  },
+  "estrategia long/v7/backtest_v7/v7cfg.py": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.1481748,
+    "ast_hash": "7c4c29915be79bf2d829888473119947",
+    "semantic_hash": "7c4c29915be79bf2d829888473119947"
+  },
+  "estrategia long/v8/backtest_v8/data.py": {
+    "mtime": 1796293824.8999665,
+    "seen": 1796294328.1481757,
+    "ast_hash": "d85302120906d1af992ea64c626bfc1e",
+    "semantic_hash": "d85302120906d1af992ea64c626bfc1e"
+  },
+  "estrategia long/v8/backtest_v8/data8.py": {
+    "mtime": 1796293824.8999665,
+    "seen": 1796294328.148177,
+    "ast_hash": "fb1839d9c3ce4c1c8474e08565884bc6",
+    "semantic_hash": "fb1839d9c3ce4c1c8474e08565884bc6"
+  },
+  "estrategia long/v8/backtest_v8/eng.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481779,
+    "ast_hash": "e1fcf5c6c9e3c3d4f729412606febc3d",
+    "semantic_hash": "e1fcf5c6c9e3c3d4f729412606febc3d"
+  },
+  "estrategia long/v8/backtest_v8/eng7.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.148181,
+    "ast_hash": "d729c0884d7bd2bfc2d0f415e58f880a",
+    "semantic_hash": "d729c0884d7bd2bfc2d0f415e58f880a"
+  },
+  "estrategia long/v8/backtest_v8/eng8.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.148182,
+    "ast_hash": "87fd96836c426414f5b6157a04b52365",
+    "semantic_hash": "87fd96836c426414f5b6157a04b52365"
+  },
+  "estrategia long/v8/backtest_v8/engtv.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481829,
+    "ast_hash": "be680864dbf7b017a5c63205579c14dc",
+    "semantic_hash": "be680864dbf7b017a5c63205579c14dc"
+  },
+  "estrategia long/v8/backtest_v8/exp8.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481838,
+    "ast_hash": "4c5967e9419bc8c25642a499aad62384",
+    "semantic_hash": "4c5967e9419bc8c25642a499aad62384"
+  },
+  "estrategia long/v8/backtest_v8/export_v8.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481845,
+    "ast_hash": "d8c5ecb4d8a508e946614b2d248adea7",
+    "semantic_hash": "d8c5ecb4d8a508e946614b2d248adea7"
+  },
+  "estrategia long/v8/backtest_v8/gen.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481855,
+    "ast_hash": "7b3b76a9e55c727d3a06d0d11697892c",
+    "semantic_hash": "7b3b76a9e55c727d3a06d0d11697892c"
+  },
+  "estrategia long/v8/backtest_v8/h7_detail.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481864,
+    "ast_hash": "fe286cf10b081a5ad4be9547d14aa9f3",
+    "semantic_hash": "fe286cf10b081a5ad4be9547d14aa9f3"
+  },
+  "estrategia long/v8/backtest_v8/h7_dev.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481872,
+    "ast_hash": "09b69ee84dd0794d9696be82495caef3",
+    "semantic_hash": "09b69ee84dd0794d9696be82495caef3"
+  },
+  "estrategia long/v8/backtest_v8/h7_holdout.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481879,
+    "ast_hash": "475322e1dd2894286ae3634742cf9280",
+    "semantic_hash": "475322e1dd2894286ae3634742cf9280"
+  },
+  "estrategia long/v8/backtest_v8/h7_robust.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481888,
+    "ast_hash": "576adf08d1474eb0e203866e5f144c77",
+    "semantic_hash": "576adf08d1474eb0e203866e5f144c77"
+  },
+  "estrategia long/v8/backtest_v8/lab.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481898,
+    "ast_hash": "b8b540f5c04ce101b211decf4af553ef",
+    "semantic_hash": "b8b540f5c04ce101b211decf4af553ef"
+  },
+  "estrategia long/v8/backtest_v8/parity.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481907,
+    "ast_hash": "5fc8350f99e29c47215ec0eb7a09d0cd",
+    "semantic_hash": "5fc8350f99e29c47215ec0eb7a09d0cd"
+  },
+  "estrategia long/v8/backtest_v8/parity2.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481917,
+    "ast_hash": "bda2490c0e391d26e07665845b76c130",
+    "semantic_hash": "bda2490c0e391d26e07665845b76c130"
+  },
+  "estrategia long/v8/backtest_v8/round8a.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481924,
+    "ast_hash": "6f68f5166f10c92f4d8f3a581403041f",
+    "semantic_hash": "6f68f5166f10c92f4d8f3a581403041f"
+  },
+  "estrategia long/v8/backtest_v8/round8b.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481934,
+    "ast_hash": "6db4824167d0fc6669f6f27908d2ed92",
+    "semantic_hash": "6db4824167d0fc6669f6f27908d2ed92"
+  },
+  "estrategia long/v8/backtest_v8/round8c.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481943,
+    "ast_hash": "647a2aea10fdf2a684fd475af224f868",
+    "semantic_hash": "647a2aea10fdf2a684fd475af224f868"
+  },
+  "estrategia long/v8/backtest_v8/sigs.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.148195,
+    "ast_hash": "ba471d2373387db7a265f1971e41e8f6",
+    "semantic_hash": "ba471d2373387db7a265f1971e41e8f6"
+  },
+  "estrategia long/v8/backtest_v8/tv_final.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481965,
+    "ast_hash": "9db014203051a407b66e16ba0c8ec19e",
+    "semantic_hash": "9db014203051a407b66e16ba0c8ec19e"
+  },
+  "estrategia long/v8/backtest_v8/tv_scan.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1481972,
+    "ast_hash": "f167f7ad7b56a29731e110e10b9730e6",
+    "semantic_hash": "f167f7ad7b56a29731e110e10b9730e6"
+  },
+  "estrategia long/v8/backtest_v8/v8_oos2.py": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.148198,
+    "ast_hash": "8e666137951bd6cd14e3ad866aa98f7d",
+    "semantic_hash": "8e666137951bd6cd14e3ad866aa98f7d"
+  },
+  "estrategia long/v9/backtest_v9/compare9.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1481988,
+    "ast_hash": "8407ae2d8d58f6dd22e511edbf2a695f",
+    "semantic_hash": "8407ae2d8d58f6dd22e511edbf2a695f"
+  },
+  "estrategia long/v9/backtest_v9/compare9b.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1482,
+    "ast_hash": "a4d0ea34527d54641a184d0f552db5d1",
+    "semantic_hash": "a4d0ea34527d54641a184d0f552db5d1"
+  },
+  "estrategia long/v9/backtest_v9/compare9c.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.148201,
+    "ast_hash": "2a1e2f71b914047359752203c3b9586f",
+    "semantic_hash": "2a1e2f71b914047359752203c3b9586f"
+  },
+  "estrategia long/v9/backtest_v9/compare9c_b.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1482017,
+    "ast_hash": "c9246ad8720a4bf57e88fefb7b130b8c",
+    "semantic_hash": "c9246ad8720a4bf57e88fefb7b130b8c"
+  },
+  "estrategia long/v9/backtest_v9/d9_diag.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1482027,
+    "ast_hash": "587cb5805a713f6db927bb914e513027",
+    "semantic_hash": "587cb5805a713f6db927bb914e513027"
+  },
+  "estrategia long/v9/backtest_v9/data.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1482038,
+    "ast_hash": "d85302120906d1af992ea64c626bfc1e",
+    "semantic_hash": "d85302120906d1af992ea64c626bfc1e"
+  },
+  "estrategia long/v9/backtest_v9/data8.py": {
+    "mtime": 1796293824.9056568,
+    "seen": 1796294328.1482048,
+    "ast_hash": "fb1839d9c3ce4c1c8474e08565884bc6",
+    "semantic_hash": "fb1839d9c3ce4c1c8474e08565884bc6"
+  },
+  "estrategia long/v9/backtest_v9/eng.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482058,
+    "ast_hash": "e1fcf5c6c9e3c3d4f729412606febc3d",
+    "semantic_hash": "e1fcf5c6c9e3c3d4f729412606febc3d"
+  },
+  "estrategia long/v9/backtest_v9/eng8.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.148207,
+    "ast_hash": "87fd96836c426414f5b6157a04b52365",
+    "semantic_hash": "87fd96836c426414f5b6157a04b52365"
+  },
+  "estrategia long/v9/backtest_v9/engtv.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482077,
+    "ast_hash": "be680864dbf7b017a5c63205579c14dc",
+    "semantic_hash": "be680864dbf7b017a5c63205579c14dc"
+  },
+  "estrategia long/v9/backtest_v9/exp8.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482086,
+    "ast_hash": "4c5967e9419bc8c25642a499aad62384",
+    "semantic_hash": "4c5967e9419bc8c25642a499aad62384"
+  },
+  "estrategia long/v9/backtest_v9/exp9.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482096,
+    "ast_hash": "c700c02b75ef2895e72a11a8a5993081",
+    "semantic_hash": "c700c02b75ef2895e72a11a8a5993081"
+  },
+  "estrategia long/v9/backtest_v9/gates9.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482105,
+    "ast_hash": "e83c8fa1ce034fdec80aa6c6ab57be9a",
+    "semantic_hash": "e83c8fa1ce034fdec80aa6c6ab57be9a"
+  },
+  "estrategia long/v9/backtest_v9/gen.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482115,
+    "ast_hash": "7b3b76a9e55c727d3a06d0d11697892c",
+    "semantic_hash": "7b3b76a9e55c727d3a06d0d11697892c"
+  },
+  "estrategia long/v9/backtest_v9/lab.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482124,
+    "ast_hash": "b8b540f5c04ce101b211decf4af553ef",
+    "semantic_hash": "b8b540f5c04ce101b211decf4af553ef"
+  },
+  "estrategia long/v9/backtest_v9/mk_exp9.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482134,
+    "ast_hash": "aaa592b68c5f132acabf09eba674feac",
+    "semantic_hash": "aaa592b68c5f132acabf09eba674feac"
+  },
+  "estrategia long/v9/backtest_v9/mk_report9.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482143,
+    "ast_hash": "43f14ab0a6c9e3aeb65ca5f1fd23b2fc",
+    "semantic_hash": "43f14ab0a6c9e3aeb65ca5f1fd23b2fc"
+  },
+  "estrategia long/v9/backtest_v9/round9a.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.148215,
+    "ast_hash": "66c333212fedda3295c7b2969e49f08a",
+    "semantic_hash": "66c333212fedda3295c7b2969e49f08a"
+  },
+  "estrategia long/v9/backtest_v9/sigs.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482158,
+    "ast_hash": "ba471d2373387db7a265f1971e41e8f6",
+    "semantic_hash": "ba471d2373387db7a265f1971e41e8f6"
+  },
+  "estrategia long/v9/backtest_v9/tv9.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482165,
+    "ast_hash": "8471f5dc4d99c990c3929e96c9841fdd",
+    "semantic_hash": "8471f5dc4d99c990c3929e96c9841fdd"
+  },
+  "estrategia long/v9/backtest_v9/tv9b.py": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.1482177,
+    "ast_hash": "c23616af3cfba915e2b59ad93389c89e",
+    "semantic_hash": "c23616af3cfba915e2b59ad93389c89e"
+  },
+  "estrategia short/tv_match/backtest_tv.py": {
+    "mtime": 1796293824.9103456,
+    "seen": 1796294328.1482184,
+    "ast_hash": "0ea7837cdea3fe48161bd60645444d69",
+    "semantic_hash": "0ea7837cdea3fe48161bd60645444d69"
+  },
+  "estrategia short/tv_match/build_data.py": {
+    "mtime": 1796293824.9103456,
+    "seen": 1796294328.148219,
+    "ast_hash": "5744a68e8adbc7d60d9a00e43f93970b",
+    "semantic_hash": "5744a68e8adbc7d60d9a00e43f93970b"
+  },
+  "estrategia short/tv_match/run_final.py": {
+    "mtime": 1796293824.9155984,
+    "seen": 1796294328.1482198,
+    "ast_hash": "b478cc7d7513e3604f9e9da04229398c",
+    "semantic_hash": "b478cc7d7513e3604f9e9da04229398c"
+  },
+  "estrategia short/w1/backtest_eth_short.py": {
+    "mtime": 1796293824.9155984,
+    "seen": 1796294328.148221,
+    "ast_hash": "8edd531b5b9ab507be27adce4d3b654f",
+    "semantic_hash": "8edd531b5b9ab507be27adce4d3b654f"
+  },
+  "estrategia short/w11/backtest_w11.py": {
+    "mtime": 1796293824.9159892,
+    "seen": 1796294328.1482217,
+    "ast_hash": "4804d13654e0e3139187ecc459ac696d",
+    "semantic_hash": "4804d13654e0e3139187ecc459ac696d"
+  },
+  "estrategia short/w12/backtest_w12.py": {
+    "mtime": 1796293824.916242,
+    "seen": 1796294328.148223,
+    "ast_hash": "9267ddf37bb02a4e681a66d72c09b492",
+    "semantic_hash": "9267ddf37bb02a4e681a66d72c09b492"
+  },
+  "estrategia short/w12/build_ext_data.py": {
+    "mtime": 1796293824.916242,
+    "seen": 1796294328.1482236,
+    "ast_hash": "455fceade56ade5d82b93f7500348e07",
+    "semantic_hash": "455fceade56ade5d82b93f7500348e07"
+  },
+  "estrategia short/w12/comun.py": {
+    "mtime": 1796293824.916242,
+    "seen": 1796294328.1482246,
+    "ast_hash": "b8f331b1dc53d0fabe7979537dc96b19",
+    "semantic_hash": "b8f331b1dc53d0fabe7979537dc96b19"
+  },
+  "estrategia short/w12/control.py": {
+    "mtime": 1796293824.916242,
+    "seen": 1796294328.1482255,
+    "ast_hash": "0814d7c396e3e4afbc0cb349d45ed6d3",
+    "semantic_hash": "0814d7c396e3e4afbc0cb349d45ed6d3"
+  },
+  "estrategia short/w12/diag1.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482263,
+    "ast_hash": "2bf167c2f00d31b7b21804985b1ee987",
+    "semantic_hash": "2bf167c2f00d31b7b21804985b1ee987"
+  },
+  "estrategia short/w12/diag12.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482272,
+    "ast_hash": "8d92eac0ba3f31363addae6d8c57f712",
+    "semantic_hash": "8d92eac0ba3f31363addae6d8c57f712"
+  },
+  "estrategia short/w12/diag2.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482286,
+    "ast_hash": "249fb8b10acf32e79e0d297edcdda1b9",
+    "semantic_hash": "249fb8b10acf32e79e0d297edcdda1b9"
+  },
+  "estrategia short/w12/eng_stop.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482294,
+    "ast_hash": "b67e41a287d7a439a6b303324bcf11b2",
+    "semantic_hash": "b67e41a287d7a439a6b303324bcf11b2"
+  },
+  "estrategia short/w12/exp12.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482303,
+    "ast_hash": "6537658289c67306807ef120405385c5",
+    "semantic_hash": "6537658289c67306807ef120405385c5"
+  },
+  "estrategia short/w12/motor.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482315,
+    "ast_hash": "b982de9625528d86ea9f812560bccea7",
+    "semantic_hash": "b982de9625528d86ea9f812560bccea7"
+  },
+  "estrategia short/w12/paso1.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482322,
+    "ast_hash": "adf7ca797ee497437b231ff4ab825410",
+    "semantic_hash": "adf7ca797ee497437b231ff4ab825410"
+  },
+  "estrategia short/w12/paso2.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.148233,
+    "ast_hash": "cf1d743bdb40a5cba3c6f1a3b45b8452",
+    "semantic_hash": "cf1d743bdb40a5cba3c6f1a3b45b8452"
+  },
+  "estrategia short/w12/paso3.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482337,
+    "ast_hash": "162d3f0b11087d00c99b79c2a9e5a5a9",
+    "semantic_hash": "162d3f0b11087d00c99b79c2a9e5a5a9"
+  },
+  "estrategia short/w12/paso4.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482348,
+    "ast_hash": "acb67e5dccc96f5f33a5601c3d8f785d",
+    "semantic_hash": "acb67e5dccc96f5f33a5601c3d8f785d"
+  },
+  "estrategia short/w12/paso4_lib.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482358,
+    "ast_hash": "8780e5dcc93bc7c170510af179b78e96",
+    "semantic_hash": "8780e5dcc93bc7c170510af179b78e96"
+  },
+  "estrategia short/w12/paso5.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482365,
+    "ast_hash": "5037ce5a8feb7f1b6a011f3d50c6eb43",
+    "semantic_hash": "5037ce5a8feb7f1b6a011f3d50c6eb43"
+  },
+  "estrategia short/w12/paso6.py": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482372,
+    "ast_hash": "b5393b059d16dd5a76d440d43d0f739e",
+    "semantic_hash": "b5393b059d16dd5a76d440d43d0f739e"
+  },
+  "estrategia short/w4/backtest_w4.py": {
+    "mtime": 1796293824.9187791,
+    "seen": 1796294328.1482384,
+    "ast_hash": "d9da77ae2a5ebf3fd9a08373574d8496",
+    "semantic_hash": "d9da77ae2a5ebf3fd9a08373574d8496"
+  },
+  "estrategias VW/vw1/backtest_vw1/criterios_vw1.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1482391,
+    "ast_hash": "4e089fa54381f705349ce9f1e0ebc5f1",
+    "semantic_hash": "4e089fa54381f705349ce9f1e0ebc5f1"
+  },
+  "estrategias VW/vw1/backtest_vw1/eng_vw.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.14824,
+    "ast_hash": "b84c9c0fa407b9bb9bf1a9503e9e42ea",
+    "semantic_hash": "b84c9c0fa407b9bb9bf1a9503e9e42ea"
+  },
+  "estrategias VW/vw1/backtest_vw1/mk_informe_vw1.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1482408,
+    "ast_hash": "9840e9803b32d93214d3e29e716cffcb",
+    "semantic_hash": "9840e9803b32d93214d3e29e716cffcb"
+  },
+  "estrategias VW/vw1/backtest_vw1/prep_vw.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1482418,
+    "ast_hash": "39c8b6973888eb610204a3ca73326cd0",
+    "semantic_hash": "39c8b6973888eb610204a3ca73326cd0"
+  },
+  "estrategias VW/vw1/backtest_vw1/run_vw1.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1482427,
+    "ast_hash": "75c5b1af3775342501feeb93aa4a05ce",
+    "semantic_hash": "75c5b1af3775342501feeb93aa4a05ce"
+  },
+  "estrategias VW/vw1/backtest_vw1/validate_vw1.py": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1482434,
+    "ast_hash": "07e63805c19df126a8cf078980278361",
+    "semantic_hash": "07e63805c19df126a8cf078980278361"
+  },
+  "estrategias VW/vw1/estres_vw1/audit.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482441,
+    "ast_hash": "78ff8e591e284c5c4fd0747019a4b935",
+    "semantic_hash": "78ff8e591e284c5c4fd0747019a4b935"
+  },
+  "estrategias VW/vw1/estres_vw1/check.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482453,
+    "ast_hash": "d6ab187a5c078640f4cd5d1a033477c0",
+    "semantic_hash": "d6ab187a5c078640f4cd5d1a033477c0"
+  },
+  "estrategias VW/vw1/estres_vw1/desc.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.148246,
+    "ast_hash": "e15bb02f8cc239bbb743691ff2925728",
+    "semantic_hash": "e15bb02f8cc239bbb743691ff2925728"
+  },
+  "estrategias VW/vw1/estres_vw1/eng_stress.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482468,
+    "ast_hash": "308bfec47d5cbaacdd3cffa8ff63e746",
+    "semantic_hash": "308bfec47d5cbaacdd3cffa8ff63e746"
+  },
+  "estrategias VW/vw1/estres_vw1/lib.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482477,
+    "ast_hash": "021a24523fa57c746fa3140628aabd96",
+    "semantic_hash": "021a24523fa57c746fa3140628aabd96"
+  },
+  "estrategias VW/vw1/estres_vw1/mk.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.148249,
+    "ast_hash": "e04030896671442c593385d1495dde89",
+    "semantic_hash": "e04030896671442c593385d1495dde89"
+  },
+  "estrategias VW/vw1/estres_vw1/rob.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482496,
+    "ast_hash": "a22eb917705b2c8c24e26cd0162fd514",
+    "semantic_hash": "a22eb917705b2c8c24e26cd0162fd514"
+  },
+  "estrategias VW/vw1/estres_vw1/scen.py": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1482506,
+    "ast_hash": "6de2192c8f9919c28c1ff4c8cdc7b205",
+    "semantic_hash": "6de2192c8f9919c28c1ff4c8cdc7b205"
+  },
+  "estrategias VW/vw1/stops_tp/eng_vw_tp.py": {
+    "mtime": 1796293824.9228027,
+    "seen": 1796294328.1482513,
+    "ast_hash": "861bca8729f3c20f220c847e985a11c4",
+    "semantic_hash": "861bca8729f3c20f220c847e985a11c4"
+  },
+  "estrategias VW/vw1/stops_tp/run_tp.py": {
+    "mtime": 1796293824.9228027,
+    "seen": 1796294328.1482525,
+    "ast_hash": "cf4ef2110498d7431dc3d0225bfb2bb3",
+    "semantic_hash": "cf4ef2110498d7431dc3d0225bfb2bb3"
+  },
+  "README.md": {
+    "mtime": 1796293824.4566948,
+    "seen": 1796294328.1482534,
+    "ast_hash": "a9ba388875d58dce2fde9ae3c443f267",
+    "semantic_hash": "a9ba388875d58dce2fde9ae3c443f267"
+  },
+  "estrategia long/README.md": {
+    "mtime": 1796293824.872695,
+    "seen": 1796294328.1482546,
+    "ast_hash": "6f41d2ac25cd02d3944577b82b33f33a",
+    "semantic_hash": "6f41d2ac25cd02d3944577b82b33f33a"
+  },
+  "estrategia long/v10/backtest_v10/LEEME.md": {
+    "mtime": 1796293824.8761878,
+    "seen": 1796294328.1482558,
+    "ast_hash": "3fcf253652938e81c57e45756cbdcc29",
+    "semantic_hash": "3fcf253652938e81c57e45756cbdcc29"
+  },
+  "estrategia long/v10/backtest_v10/oos_access_log.txt": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1482565,
+    "ast_hash": "d99fae1fc91b8673d305bfc177a58af6",
+    "semantic_hash": "d99fae1fc91b8673d305bfc177a58af6"
+  },
+  "estrategia long/v10/backtest_v10/v10_prereg.txt": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1482573,
+    "ast_hash": "50f9df9cafd1b2e2b1eb214a82049293",
+    "semantic_hash": "50f9df9cafd1b2e2b1eb214a82049293"
+  },
+  "estrategia long/v10/informe_V10.md": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1482606,
+    "ast_hash": "448afaa4a2ea1019e2f311dd20f38eb2",
+    "semantic_hash": "448afaa4a2ea1019e2f311dd20f38eb2"
+  },
+  "estrategia long/v11/LEEME.md": {
+    "mtime": 1796293824.892695,
+    "seen": 1796294328.1482613,
+    "ast_hash": "c84af720f9f613160fa2afe65609ade5",
+    "semantic_hash": "c84af720f9f613160fa2afe65609ade5"
+  },
+  "estrategia long/v11/comparacion_TradingView_1D.md": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1482625,
+    "ast_hash": "4011a54de82693a6e32b7407337dcc70",
+    "semantic_hash": "4011a54de82693a6e32b7407337dcc70"
+  },
+  "estrategia long/v11/informe_V11.md": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1482632,
+    "ast_hash": "23cd65e39bb27716d4bbbf96e07b9968",
+    "semantic_hash": "23cd65e39bb27716d4bbbf96e07b9968"
+  },
+  "estrategia long/v11/v11_prereg.txt": {
+    "mtime": 1796293824.8966243,
+    "seen": 1796294328.1482642,
+    "ast_hash": "68cd1d1352fd5dd166d1a0924b20b33d",
+    "semantic_hash": "68cd1d1352fd5dd166d1a0924b20b33d"
+  },
+  "estrategia long/v6/backtest_v6/README.md": {
+    "mtime": 1796293824.8978004,
+    "seen": 1796294328.148265,
+    "ast_hash": "d657607fba1d5babb62e5baa76d9c70f",
+    "semantic_hash": "d657607fba1d5babb62e5baa76d9c70f"
+  },
+  "estrategia long/v6/backtest_v6/oos_access_log.txt": {
+    "mtime": 1796293824.8978395,
+    "seen": 1796294328.148266,
+    "ast_hash": "db8e2f9c4f231e01f44de087e4b4e123",
+    "semantic_hash": "db8e2f9c4f231e01f44de087e4b4e123"
+  },
+  "estrategia long/v7/backtest_v7/oos_access_log.txt": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148267,
+    "ast_hash": "c046554828e778153d9bbaba5f801921",
+    "semantic_hash": "c046554828e778153d9bbaba5f801921"
+  },
+  "estrategia long/v7/informe_V7.md": {
+    "mtime": 1796293824.8988419,
+    "seen": 1796294328.148268,
+    "ast_hash": "a4e3f8ef0128802eb7c11f1418bd7f4d",
+    "semantic_hash": "a4e3f8ef0128802eb7c11f1418bd7f4d"
+  },
+  "estrategia long/v8/backtest_v8/LEEME.md": {
+    "mtime": 1796293824.899939,
+    "seen": 1796294328.1482687,
+    "ast_hash": "d5757376a9dca7661b7be7146c744e19",
+    "semantic_hash": "d5757376a9dca7661b7be7146c744e19"
+  },
+  "estrategia long/v8/informe_V8.md": {
+    "mtime": 1796293824.9006948,
+    "seen": 1796294328.1482701,
+    "ast_hash": "975fc1f6e9bec3a5416980786ebd7a35",
+    "semantic_hash": "975fc1f6e9bec3a5416980786ebd7a35"
+  },
+  "estrategia long/v9/backtest_v9/LEEME.md": {
+    "mtime": 1796293824.9056137,
+    "seen": 1796294328.148271,
+    "ast_hash": "72379c9babe0459b4fc8f641173e704e",
+    "semantic_hash": "72379c9babe0459b4fc8f641173e704e"
+  },
+  "estrategia long/v9/informe_V9.md": {
+    "mtime": 1796293824.9062514,
+    "seen": 1796294328.148272,
+    "ast_hash": "e686a2f2c56070c77b825db76600df27",
+    "semantic_hash": "e686a2f2c56070c77b825db76600df27"
+  },
+  "estrategia short/ENCARGO_CODEX.md": {
+    "mtime": 1796293824.9086947,
+    "seen": 1796294328.148273,
+    "ast_hash": "e5288ea6d70e459f35b92fdf1f3e07e0",
+    "semantic_hash": "e5288ea6d70e459f35b92fdf1f3e07e0"
+  },
+  "estrategia short/README.md": {
+    "mtime": 1796293824.9103022,
+    "seen": 1796294328.1482737,
+    "ast_hash": "4484eac12f55309a1cad3c8c35339a40",
+    "semantic_hash": "4484eac12f55309a1cad3c8c35339a40"
+  },
+  "estrategia short/tv_match/FUENTES_DE_DATOS.md": {
+    "mtime": 1796293824.9103456,
+    "seen": 1796294328.1482747,
+    "ast_hash": "a71ac33b1ed76b4ede7c2e9dad337a99",
+    "semantic_hash": "a71ac33b1ed76b4ede7c2e9dad337a99"
+  },
+  "estrategia short/tv_match/README.md": {
+    "mtime": 1796293824.9103456,
+    "seen": 1796294328.1482754,
+    "ast_hash": "5781ba4ce7886c66b430031cf502444d",
+    "semantic_hash": "5781ba4ce7886c66b430031cf502444d"
+  },
+  "estrategia short/w10/W10_resultados.md": {
+    "mtime": 1796293824.9158978,
+    "seen": 1796294328.1482763,
+    "ast_hash": "2c17aa2669d956c6b65e80cef85694f6",
+    "semantic_hash": "2c17aa2669d956c6b65e80cef85694f6"
+  },
+  "estrategia short/w11/W11_resultados.md": {
+    "mtime": 1796293824.9159892,
+    "seen": 1796294328.1482773,
+    "ast_hash": "e180b8f19e4a1a75dafaa35c1b88afd3",
+    "semantic_hash": "e180b8f19e4a1a75dafaa35c1b88afd3"
+  },
+  "estrategia short/w11/auditoria_Pine_motor_W10_W11.md": {
+    "mtime": 1796293824.9159892,
+    "seen": 1796294328.1482782,
+    "ast_hash": "4d332152c94195649be7d3f6ab823651",
+    "semantic_hash": "4d332152c94195649be7d3f6ab823651"
+  },
+  "estrategia short/w11/preregistro_W12_walk_forward.md": {
+    "mtime": 1796293824.9159892,
+    "seen": 1796294328.148279,
+    "ast_hash": "e81e868d9a29de644c33dc96d942ead6",
+    "semantic_hash": "e81e868d9a29de644c33dc96d942ead6"
+  },
+  "estrategia short/w12/W12_resultados.md": {
+    "mtime": 1796293824.916242,
+    "seen": 1796294328.1482801,
+    "ast_hash": "02a8f3ac2f50e8baab97f2f4565105db",
+    "semantic_hash": "02a8f3ac2f50e8baab97f2f4565105db"
+  },
+  "estrategia short/w12/informe_cortos_y_stops.md": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.148281,
+    "ast_hash": "5dc20177ed3c29d795bea06f47aaade5",
+    "semantic_hash": "5dc20177ed3c29d795bea06f47aaade5"
+  },
+  "estrategia short/w12/prereg.txt": {
+    "mtime": 1796293824.9174743,
+    "seen": 1796294328.1482823,
+    "ast_hash": "183a9410b7bacd03b8c282c2ee54b005",
+    "semantic_hash": "183a9410b7bacd03b8c282c2ee54b005"
+  },
+  "estrategia short/w5/W5_resultados.md": {
+    "mtime": 1796293824.9206703,
+    "seen": 1796294328.1482832,
+    "ast_hash": "ca6019bddf2f1c5d06235d86063cc124",
+    "semantic_hash": "ca6019bddf2f1c5d06235d86063cc124"
+  },
+  "estrategia short/w6/W6_resultados.md": {
+    "mtime": 1796293824.920728,
+    "seen": 1796294328.1482944,
+    "ast_hash": "7f1b4ec1d566ebdc3786848d26aebf9e",
+    "semantic_hash": "7f1b4ec1d566ebdc3786848d26aebf9e"
+  },
+  "estrategia short/w8/W8_resultados.md": {
+    "mtime": 1796293824.920789,
+    "seen": 1796294328.1482956,
+    "ast_hash": "24bae9acc362640598bfe7a1cc7f9083",
+    "semantic_hash": "24bae9acc362640598bfe7a1cc7f9083"
+  },
+  "estrategia short/w9/W9_resultados.md": {
+    "mtime": 1796293824.9208686,
+    "seen": 1796294328.1482966,
+    "ast_hash": "e0e4f0f3ab238bd1168853edf6e5be4f",
+    "semantic_hash": "e0e4f0f3ab238bd1168853edf6e5be4f"
+  },
+  "estrategias VW/README.md": {
+    "mtime": 1796293824.9208686,
+    "seen": 1796294328.1482975,
+    "ast_hash": "9545376aa970e27f88475ac51922f71e",
+    "semantic_hash": "9545376aa970e27f88475ac51922f71e"
+  },
+  "estrategias VW/vw1/LEEME.md": {
+    "mtime": 1796293824.9209106,
+    "seen": 1796294328.1482985,
+    "ast_hash": "22c9ce8e0d1f203fe38bfb83346b3759",
+    "semantic_hash": "22c9ce8e0d1f203fe38bfb83346b3759"
+  },
+  "estrategias VW/vw1/backtest_vw1/LEEME.md": {
+    "mtime": 1796293824.9209876,
+    "seen": 1796294328.1482992,
+    "ast_hash": "afd81428934c79a1a0b4498432ac3b69",
+    "semantic_hash": "afd81428934c79a1a0b4498432ac3b69"
+  },
+  "estrategias VW/vw1/backtest_vw1/oos_access_log.txt": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1483,
+    "ast_hash": "7ffee04d2b119ed6553a785162345bd4",
+    "semantic_hash": "7ffee04d2b119ed6553a785162345bd4"
+  },
+  "estrategias VW/vw1/backtest_vw1/vw1_prereg.txt": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1483011,
+    "ast_hash": "50edace05823875fb794cdf33a83fe7d",
+    "semantic_hash": "50edace05823875fb794cdf33a83fe7d"
+  },
+  "estrategias VW/vw1/estres_vw1/LEEME.md": {
+    "mtime": 1796293824.9210293,
+    "seen": 1796294328.1483018,
+    "ast_hash": "da26ab88e28a9423c591375a481e1887",
+    "semantic_hash": "da26ab88e28a9423c591375a481e1887"
+  },
+  "estrategias VW/vw1/informe_VW1_backtest.md": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.1483028,
+    "ast_hash": "02092e5f0bb0c15f475b9562b0955b87",
+    "semantic_hash": "02092e5f0bb0c15f475b9562b0955b87"
+  },
+  "estrategias VW/vw1/informe_VW1_estres.md": {
+    "mtime": 1796293824.9217136,
+    "seen": 1796294328.148304,
+    "ast_hash": "4ea7470a333563c7dc17e4e47941293f",
+    "semantic_hash": "4ea7470a333563c7dc17e4e47941293f"
+  },
+  "estrategias VW/vw1/stops_tp/informe_stops_TP.md": {
+    "mtime": 1796293824.9228027,
+    "seen": 1796294328.1483052,
+    "ast_hash": "b3fe02f24ab03bf8e42bd1c6c8e2fe68",
+    "semantic_hash": "b3fe02f24ab03bf8e42bd1c6c8e2fe68"
+  }
+}
