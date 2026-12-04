@@ -1,0 +1,47 @@
+VW1 - ESTUDIO DE MEJORA: PRE-REGISTRO
+Escrito el 2026-12-04, DESPUÉS del diagnóstico (diagnostico.py) y ANTES de ejecutar ninguna modificación.
+
+1. Qué dice el diagnóstico (todo con costes 0,06 % + 0,06 %, datos hasta 2026-11-30)
+- Los peores tramos son: 2025-2026 en 4H (el SHORT gana solo el 21-28 % de las veces), 2026 en 1D (año negativo, −12 %:
+  los LONG pierden en un año en que ETH cae un 44 %) y las caídas de 2022-23, causadas sobre todo por cortos en rebotes.
+- LONG: las compras hechas con el precio muy por encima de la EMA 800 h (tercio superior, > ~5 ATR) rinden casi cero,
+  antes y después de 2024. Casi todo el beneficio del LONG viene de las operaciones que llegan al objetivo de +20 ATR.
+- SHORT: ningún grupo de contexto (impulso, volatilidad, extensión, tiempo en régimen) separa bien las buenas de las malas
+  a la vez antes y después de 2024.
+
+2. Lo que NO se va a probar, porque ya se probó y se descartó (no se repite para no minar datos)
+- LONG: filtro de extensión (> 6 / > 8 ATR) y tamaño reducido por extensión (V9: falla en BTC/DOGE y en 2015-17,
+  las grandes subidas empiezan "estiradas"); rejilla Donchian x EMA x ATR x k; salidas temporales, por EMA o por BTC;
+  trailing distinto; TP 0-40; filtros de volatilidad/ADX/régimen; enfriamiento; volumen; confirmación (V6-V10, stops_tp).
+- SHORT: W11 (stop por tipo de entrada), enfriamiento tras pérdida, lateralidad, pendiente de la EMA, salida si la ruptura
+  falla, régimen BTC o SMA 200, stop inicial, más riesgo (W12 y estudio de cortos de 2026-11-30).
+Conclusión previa: con cientos de variantes ya descartadas sobre la lógica, la probabilidad de encontrar otra regla
+de precio que mejore de verdad es baja. Este estudio prueba en cambio cambios de CÓMO SE OPERA VW1, sin tocar su lógica ni
+sus parámetros, que reducen la dependencia de los puntos débiles encontrados (una temporalidad mala, un activo).
+
+3. Modificaciones a probar (sin parámetros libres; ninguna se ajusta)
+  M1 Cartera de temporalidades: VW1 en ETH 1H + 4H + 1D a la vez, 1/3 del capital en cada una, cuentas separadas,
+     sin reequilibrar (lo que sale de tener tres gráficos en TradingView, cada uno con su capital).
+  M2 Segundo activo: VW1 en BTC con exactamente la misma lógica y parámetros (el filtro BTC del LONG pasa a ser el
+     propio BTC > EMA 800 h). Por temporalidad, cartera ETH + BTC al 50 %, cuentas separadas, sin reequilibrar.
+  M3 Cartera completa: ETH y BTC x 1H, 4H, 1D, 1/6 del capital en cada una.
+Para cada tramo la cartera arranca con el capital repartido a partes iguales al inicio del tramo.
+
+4. Tramos: TRAIN 2017-08-17 -> 2021-12-31 | VAL 2022-2023 | OOS 2024-01-01 -> 2026-10-03 | NUEVO 2026-10-04 -> 2026-11-30
+   (solo descriptivo: 2-5 operaciones por temporalidad) | FULL.
+   Costes 0,06 % + 0,06 % por lado (TradingView del usuario) y, como estrés, el doble.
+
+5. Criterio de aceptación (fijado ahora, se informa de todo)
+  M1 se acepta si, en cada uno de TRAIN, VAL y OOS: Calmar de la cartera >= media de los Calmar de las tres
+     temporalidades por separado Y caída máxima de la cartera menor (en valor absoluto) que la media de sus caídas.
+     Debe seguir cumpliéndose en OOS con costes x2.
+  M2 se acepta si (a) VW1 en BTC sola tiene rentabilidad > 0 en TRAIN, VAL y OOS en al menos 2 de las 3 temporalidades, y
+     (b) la cartera ETH+BTC supera en Calmar a ETH sola en OOS y en al menos uno de TRAIN/VAL, en al menos 2 de las 3
+     temporalidades. Y (b) debe seguir cumpliéndose en OOS con costes x2 en al menos 2 de 3.
+  M3 solo se recomienda si M1 y M2 se aceptan; sus cifras se dan como descripción.
+  Comprobación adicional, solo descriptiva: VW1 en DOGE (datos 2019-07 -> 2026-10).
+Advertencias de antemano:
+  - Una cartera casi siempre baja la caída frente a la media de sus partes; M1 mide cuánto, no si "descubre" algo.
+  - Elegir a posteriori la temporalidad que mejor salió (1H) sería sesgo de selección: no se hará.
+  - BTC se ha usado como activo de control en V9/V10 para el LONG, pero VW1 completa (con SHORT) nunca se ha medido en BTC.
+Prohibido: cambiar pesos, activos, tramos o criterio después de ver resultados; cambiar parámetros de VW1.
