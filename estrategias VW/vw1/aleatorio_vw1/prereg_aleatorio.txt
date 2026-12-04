@@ -1,0 +1,45 @@
+VW1 - PRE-REGISTRO DE LAS PRUEBAS CON ENTRADAS Y SALIDAS ALEATORIAS
+Escrito el 2026-12-04 ANTES de ejecutar ninguna simulación aleatoria. No se cambia nada de VW1: solo se mide.
+
+Pregunta: ¿la entrada y la salida de VW1 (LONG V10 + SHORT W10) ganan claramente a entradas y salidas puestas al azar
+en las mismas condiciones? Si no, el beneficio viene del mercado (ETH subió mucho) o de la otra pieza.
+
+Estrategia y motor: VW1 tal cual (backtest_vw1/eng_vw.joint, copiado en eng_rand.py con salida aleatoria opcional).
+Una posición a la vez, sin inversión, riesgos por defecto (LONG 5 %; SHORT 1H 6 % / 4H 4 % / 1D 5 %), apalancamiento máx. 2x.
+Costes para TODO (real y aleatorio): comisión 0,06 % + slippage 0,06 % por lado, sin funding (los del TradingView del usuario).
+Datos: los de backtest_vw1 (ETH/BTC 2017-08-17 -> 2026-10-03). Temporalidades 1H, 4H y 1D.
+
+Pruebas (1.000 simulaciones cada una, semillas fijas):
+  1a Entradas LONG al azar, SHORT real, salidas reales.        -> ¿aporta la entrada LONG?
+  1b Entradas SHORT al azar, LONG real, salidas reales.        -> ¿aporta la entrada SHORT?
+  1c Entradas de los dos lados al azar, salidas reales.        -> ¿aporta la entrada en conjunto?
+  2a Entradas reales, salida LONG al azar (por tiempo).         -> ¿aporta la salida LONG (stop/trailing/TP)?
+  2b Entradas reales, salida SHORT al azar.                     -> ¿aporta la salida SHORT (Chandelier/toma parcial)?
+  2c Entradas reales, salidas de los dos lados al azar.         -> ¿aporta la salida en conjunto?
+  3  Entradas y salidas al azar en los dos lados.               -> referencia: lo que da el mercado solo.
+  4a/4b/4c Como 1a/1b/1c pero el azar solo puede entrar cuando el filtro de tendencia lo permite
+           (LONG: cierre > EMA 800 h y BTC > EMA 800 h; SHORT: cierre < EMA 600 (barras 4h) + filtro de volatilidad
+           y, en 1H, el de extensión). -> ¿aporta el gatillo (ruptura) por encima del filtro?
+Cómo es el azar:
+  - Entrada al azar: cada barra tiene una probabilidad fija p de dar señal (independiente del precio). p se calibra por lado y
+    temporalidad para que el número MEDIO de operaciones de ese lado en todo el periodo sea igual al de VW1 real.
+    La dirección se mantiene (el lado LONG solo compra, el SHORT solo vende). Tamaño, stop y reglas: iguales.
+  - Salida al azar: sin stop, trailing ni objetivo; se sale en la apertura tras N barras, con N sacado al azar (con reemplazo)
+    de las duraciones de las operaciones reales de VW1 de ese lado y temporalidad. El tamaño se calcula igual que en VW1.
+  - Lo que el azar no toca se queda como en VW1.
+
+Tramos: TRAIN 2017-08-17 -> 2021-12-31 | VAL 2022-2023 | OOS 2024-01-01 -> 2026-10-03 (OOS1 + OOS2) | FULL.
+Medidas: Calmar (rentabilidad anual / caída máxima), rentabilidad anual, caída máxima, factor de beneficio.
+Lo que se informa: el percentil de VW1 real entre las 1.000 simulaciones (% de simulaciones peores que la real).
+
+Criterio de lectura (fijado ahora; se informa de todo, salga como salga):
+  Medida principal: Calmar en OOS (2024-01-01 -> 2026-10-03).
+  "Ventaja clara"            : VW1 real >= percentil 95 en al menos 2 de las 3 temporalidades.
+  "Indicio, no concluyente"  : no llega a lo anterior, pero >= percentil 80 en al menos 2 de las 3.
+  "Sin ventaja demostrada"   : el resto.
+  Se aplica a cada prueba 1a-4c. FULL, TRAIN y VAL se dan como descripción (en TRAIN se ajustaron los parámetros: ganar allí no prueba nada).
+Advertencias conocidas de antemano:
+  - El tramo OOS ya se ha mirado en estudios anteriores (no es virgen), pero aquí no se elige nada con él.
+  - Son 10 pruebas x 3 temporalidades: alguna puede salir "bien" o "mal" por casualidad. Se lee el conjunto.
+  - Que una pieza no supere al azar no obliga a cambiar nada; cualquier cambio sería un estudio aparte con su propio pre-registro.
+Prohibido: cambiar parámetros de VW1, el criterio o los tramos después de ver resultados.

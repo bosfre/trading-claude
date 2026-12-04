@@ -60,6 +60,16 @@ Informe: [`informe_VW1_estres.md`](informe_VW1_estres.md) · código y CSV: [`es
 
 Informe, código y datos en [`stops_tp/`](stops_tp/informe_stops_TP.md). El stop es trailing; ningún take profit fijo mejora VW1 de forma consistente, así que no se cambia nada.
 
+## Entradas y salidas al azar (2026-12-04)
+
+Informe: [`aleatorio_vw1/informe_aleatorio_VW1.md`](aleatorio_vw1/informe_aleatorio_VW1.md). VW1 se ha comparado con 1.000 versiones con entradas y/o salidas al azar en cada temporalidad (criterio pre-registrado, tramo 2024 → 2026-10).
+- El sistema completo gana claramente al azar (percentil 99 / 96 / 94 en 1H / 4H / 1D).
+- La salida aporta mucho, sobre todo el stop del SHORT.
+- La entrada SHORT aporta en 1H y 1D, pero no en 4H.
+- La ruptura que dispara el LONG no gana a comprar al azar cuando el filtro de tendencia está activo: el mérito del LONG es el filtro y la salida.
+
+No se ha cambiado nada.
+
 ## Siguientes pasos naturales
 
 1. Compilar en TradingView (1H, 4H, 1D) y comparar con la tabla del apartado 8 del informe; comprobar también que con `Operar SHORT` desactivado se parece a V10 y con `Operar LONG` desactivado a W10 (con la diferencia de costes del punto 1).
