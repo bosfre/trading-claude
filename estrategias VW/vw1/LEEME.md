@@ -70,6 +70,14 @@ Informe: [`aleatorio_vw1/informe_aleatorio_VW1.md`](aleatorio_vw1/informe_aleato
 
 No se ha cambiado nada.
 
+## Dónde falla y qué cambiar (2026-12-04)
+
+Informe: [`mejora_vw1/informe_mejora_VW1.md`](mejora_vw1/informe_mejora_VW1.md).
+- **Dónde falla:** cortos en rebotes bajistas y en 4H en 2025-26; largos de 1D en 2026; largos que compran con el precio muy estirado.
+- **La lógica no se toca:** las reglas que atacan esos fallos ya se descartaron en V9, W11 y W12.
+- **Se acepta operar 1H + 4H + 1D a la vez, 1/3 del capital en cada una:** más robusto que la media de las tres, pero no mejor que 1H sola.
+- **Se rechaza añadir BTC.**
+
 ## Siguientes pasos naturales
 
 1. Compilar en TradingView (1H, 4H, 1D) y comparar con la tabla del apartado 8 del informe; comprobar también que con `Operar SHORT` desactivado se parece a V10 y con `Operar LONG` desactivado a W10 (con la diferencia de costes del punto 1).

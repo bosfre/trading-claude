@@ -1,0 +1,15 @@
+costes,prueba,tramo,detalle,cumple
+x1,M1,TRAIN,Calmar cartera 6.39 vs media 4.82; caída -13.2 % vs media -17.3 %,True
+x1,M1,VAL,Calmar cartera 1.83 vs media 1.60; caída -20.9 % vs media -24.1 %,True
+x1,M1,OOS,Calmar cartera 1.57 vs media 1.40; caída -22.5 % vs media -25.9 %,True
+x1,M1,TOTAL,,True
+x1,M2,1H,BTC sola rent>0 en TRAIN/VAL/OOS: True; cartera > ETH en OOS: False; en TRAIN o VAL: True,False
+x1,M2,4H,BTC sola rent>0 en TRAIN/VAL/OOS: True; cartera > ETH en OOS: True; en TRAIN o VAL: False,False
+x1,M2,1D,BTC sola rent>0 en TRAIN/VAL/OOS: True; cartera > ETH en OOS: False; en TRAIN o VAL: True,False
+x1,M2,TOTAL,(a) 3/3 TF; (b) 0/3 TF,False
+x2,M1,OOS,Calmar cartera 1.02 vs media 0.95; caída -25.7 % vs media -28.5 %,True
+x2,M1,TOTAL,,True
+x2,M2,1H,BTC sola rent>0 en OOS: True; cartera > ETH en OOS: False; en TRAIN o VAL: True,False
+x2,M2,4H,BTC sola rent>0 en OOS: True; cartera > ETH en OOS: False; en TRAIN o VAL: True,False
+x2,M2,1D,BTC sola rent>0 en OOS: True; cartera > ETH en OOS: False; en TRAIN o VAL: True,False
+x2,M2,TOTAL,(a) 3/3 TF; (b) 0/3 TF,False
